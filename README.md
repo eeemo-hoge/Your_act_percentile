@@ -1,14 +1,21 @@
 # Your_act_percentile
-simply convert your act hours to percentile program written by C.
-have you ever wondering hour many percent, you spending inside, outside or bed or etc.
-this program would show info about that.
+This is a simple program that calculates where you spend your time.
 
-## How to use
-please use "gcc" or etc.
-and run "./a.out"
+## Usage
+- please use "gcc" or etc.
 
-## Information image
+cd src/v.x.x
+
+gcc main.c
+
+./a.out
+
+
+## Images
 ![description image](https://github.com/eeemo-hoge/Your_act_percentile/tree/main/images/image4.png)
+
+## Features
+- Show how many percent or days you spend in some places.
 
 ## License
 
